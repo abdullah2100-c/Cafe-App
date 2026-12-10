@@ -59,8 +59,3 @@ SUBMISSION_CHECKLIST.md → What to print and submit
 - JavaScript only — no TypeScript
 - One commit per question on GitHub
 
----
-
-## Repository
-
-https://github.com/janiMTS/App-project
